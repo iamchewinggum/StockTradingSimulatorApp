@@ -10,9 +10,9 @@ void TradingInfo::recordTrade(const Trade& trade)
     trades.push_back(trade);
 }
 
-void setProfit(double profit)
+void TradingInfo::setProfit(double newprofit)
 {
-    profit = profit;
+    profit = newprofit;
 }   
 
 const std::vector<Trade>& TradingInfo::getTrades() const
