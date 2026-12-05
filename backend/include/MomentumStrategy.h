@@ -14,9 +14,6 @@
 
 class MomentumStrategy: public InvestmentStrategy
 {
-    private:
-        std::unique_ptr<InvestmentStrategy> strategy;
-    
     public:
         MomentumStrategy();
         std::vector<Trade> decide(const StockMarket& market, double money) const override;
