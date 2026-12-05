@@ -41,7 +41,8 @@ void TradingBot::onNewDay(const StockMarket& market) {
         for (int i = 0; i < (int)plan.size(); i++)
         {
             Trade t = plan[i];
-            if (t.shares <= 0) continue;
+            if (t.shares <= 0)
+                continue;
 
             double cost = t.shares * t.price;
             if (t.isBuy && bank.canAfford(cost) && bank.withdraw(cost))
